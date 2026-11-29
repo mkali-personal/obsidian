@@ -18,6 +18,13 @@ State is stored in the plugin's `data.json`, which syncs alongside the vault and
 
 **Install:** copy the `per-machine-workspace/` folder into `<vault>/.obsidian/plugins/`, then enable it under Settings → Community Plugins.
 
+# url-aware-link
+
+Makes **Ctrl+K** (insert link) put a selected URL in the link's URL part — `[](https://...)` — instead of its display text. Any other selection behaves as usual.
+It takes over Obsidian's built-in *Insert Markdown link* command, so no hotkey changes are needed; disabling the plugin restores the original behavior.
+
+**Install:** copy the `url-aware-link/` folder into `<vault>/.obsidian/plugins/`, then enable it under Settings → Community Plugins.
+
 # LabArchives Reorganization Scripts
 
 These scripts reorganize a raw LabArchives offline export into a clean,

@@ -1,0 +1,9 @@
+{
+  "id": "orphan-attachment-mover",
+  "name": "Orphan Attachment Mover",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Finds unreferenced .png/.jpg/.jpeg/.svg files in a configured folder and moves them to an 'obsidian orphan attachments' folder on the desktop.",
+  "author": "",
+  "isDesktopOnly": true
+}

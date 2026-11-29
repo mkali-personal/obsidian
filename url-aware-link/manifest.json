@@ -1,0 +1,10 @@
+{
+  "id": "url-aware-link",
+  "name": "URL-Aware Link",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Ctrl+K on a selected URL puts it in the link's URL part instead of its display text.",
+  "author": "mkali",
+  "authorUrl": "https://github.com/mkali-personal",
+  "isDesktopOnly": false
+}

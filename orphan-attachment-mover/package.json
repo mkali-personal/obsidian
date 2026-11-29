@@ -1,0 +1,17 @@
+{
+  "name": "orphan-attachment-mover",
+  "version": "1.0.0",
+  "description": "Obsidian plugin that moves unreferenced image attachments to a folder on the desktop",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "esbuild": "^0.20.2",
+    "obsidian": "^1.5.7",
+    "tslib": "^2.6.2",
+    "typescript": "^5.4.5"
+  }
+}
